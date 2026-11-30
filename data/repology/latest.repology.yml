@@ -1,15 +1,11 @@
-- repo: pkgsrc_current
-  srcname: games/digger
-  binname: digger
-  visiblename: games/digger
+- repo: haikuports_master
+  srcname: games-arcade/digger
+  visiblename: games-arcade/digger
   version: "20020314"
-  origversion: 20020314nb8
+  origversion: null
   status: newest
-  summary: Digger Remastered
-  maintainers:
-    - pkgsrc-users@netbsd.org
   categories:
-    - games
+    - games-arcade
 - repo: alt_p11
   srcname: digger
   binnames:
@@ -191,14 +187,6 @@
     - GPL-2
   categories:
     - games-arcade
-- repo: haikuports_master
-  srcname: games-arcade/digger
-  visiblename: games-arcade/digger
-  version: "20020314"
-  origversion: null
-  status: newest
-  categories:
-    - games-arcade
 - repo: kali_rolling
   subrepo: main
   srcname: digger
@@ -329,6 +317,18 @@
     - pkgsrc-users@netbsd.org
   categories:
     - games
+- repo: pkgsrc_current
+  srcname: games/digger
+  binname: digger
+  visiblename: games/digger
+  version: "20020314"
+  origversion: 20020314nb8
+  status: newest
+  summary: Digger Remastered
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - games
 - repo: raspbian_testing
   subrepo: main
   srcname: digger
@@ -379,21 +379,6 @@
     - GPLv2+
   categories:
     - Games/Arcade
-- repo: rpmsphere
-  srcname: digger
-  binnames:
-    - digger
-    - digger-debuginfo
-    - digger-debugsource
-  visiblename: digger
-  version: "20020314"
-  origversion: 20020314-1
-  status: newest
-  summary: 經典遊戲 Digger 的 Unix 版本
-  licenses:
-    - GPL
-  categories:
-    - Amusements/Games
 - repo: slackbuilds
   srcname: games/digger
   visiblename: games/digger
