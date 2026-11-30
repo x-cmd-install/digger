@@ -48,7 +48,7 @@ x install digger
 
 ## 流行度
 
-- **Star**: 5,085 · **Fork**: 613 · **开放 issue**: 654 · **贡献者**: 84
+- **Star**: 5,085 · **Fork**: 614 · **开放 issue**: 654 · **贡献者**: 84
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install digger
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 1 | 1 | 10 | 1 | 6 | 1 |
-| last60d | 2026-09-30 | 4 | 5 | 23 | 3 | 15 | 5 |
-| 90d | 2026-08-31 | 7 | 9 | 27 | 5 | 19 | 11 |
-| last180d | 2026-06-02 | 11 | 15 | 38 | 5 | 32 | 14 |
-| 360d | 2025-12-04 | 59 | 80 | 73 | 14 | 54 | 71 |
-| last720d | 2024-12-09 | 100 | 508 | 87 | 44 | 158 | 645 |
+| 30d | 2026-10-31 | 0 | 1 | 9 | 1 | 6 | 0 |
+| last60d | 2026-10-01 | 3 | 5 | 22 | 3 | 13 | 0 |
+| 90d | 2026-09-01 | 7 | 9 | 27 | 5 | 19 | 0 |
+| last180d | 2026-06-03 | 11 | 15 | 38 | 5 | 32 | 0 |
+| 360d | 2025-12-05 | 58 | 77 | 73 | 14 | 54 | 0 |
+| last720d | 2024-12-10 | 100 | 508 | 87 | 44 | 158 | 645 |
 
 ## Release 资产
 
@@ -173,6 +173,16 @@ x install digger
 | [digger-ee-cli-windows-arm64.exe.sha256](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-windows-arm64.exe.sha256) | 65 B | `native/win/arm64` |
 | [LICENSE](https://github.com/diggerhq/digger/releases/download/v0.6.155/LICENSE) | 1.0 KiB | `other` |
 
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/digger) 上共有 **31** 个发行版报告此项目。**9** 个 ✅ 已是最新上游版本，**13** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `2.9.1` | ⚠️ outdated |
+| Debian 14 | `2.9.1` | ⚠️ outdated |
+| Fedora rawhide | `2.6.1` | ⚠️ outdated |
+
 ## 改进这些数据
 
 digger 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `digger` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -182,4 +192,4 @@ digger 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261129.yml` · 2026-11-29T07:15:17Z._
+_数据快照: `data/card/261130.yml` · 2026-11-30T08:34:15Z._
