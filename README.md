@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,087 · **Forks**: 615 · **Open issues**: 654 · **Contributors**: 84
+- **Stars**: 5,087 · **Forks**: 616 · **Open issues**: 654 · **Contributors**: 84
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 1 | 8 | 1 | 4 | 1 |
-| last60d | 2026-10-02 | 3 | 5 | 19 | 1 | 13 | 5 |
-| 90d | 2026-09-02 | 7 | 9 | 27 | 5 | 18 | 11 |
-| last180d | 2026-06-04 | 11 | 13 | 38 | 5 | 32 | 14 |
-| 360d | 2025-12-06 | 53 | 77 | 73 | 14 | 54 | 71 |
-| last720d | 2024-12-11 | 100 | 508 | 87 | 44 | 158 | 645 |
+| 30d | 2026-11-02 | 0 | 1 | 8 | 1 | 4 | 1 |
+| last60d | 2026-10-03 | 3 | 5 | 19 | 1 | 13 | 5 |
+| 90d | 2026-09-03 | 7 | 9 | 27 | 5 | 18 | 11 |
+| last180d | 2026-06-05 | 10 | 13 | 38 | 5 | 32 | 14 |
+| 360d | 2025-12-07 | 51 | 77 | 73 | 14 | 54 | 71 |
+| last720d | 2024-12-12 | 100 | 507 | 87 | 44 | 158 | 645 |
 
 ## Release assets
 
@@ -173,16 +173,6 @@ Lowest-scoring checks:
 | [digger-ee-cli-windows-arm64.exe.sha256](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-windows-arm64.exe.sha256) | 65 B | `native/win/arm64` |
 | [LICENSE](https://github.com/diggerhq/digger/releases/download/v0.6.155/LICENSE) | 1.0 KiB | `other` |
 
-## Distribution status
-
-Reported by **31** distros on [repology.org](https://repology.org/project/digger). **9** are ✅ on the latest upstream release, **13** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.9.1` | ⚠️ outdated |
-| Debian 14 | `2.9.1` | ⚠️ outdated |
-| Fedora rawhide | `2.6.1` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for digger lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `digger` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -192,4 +182,4 @@ Install metadata for digger lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T15:58:17Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T23:25:45Z._
