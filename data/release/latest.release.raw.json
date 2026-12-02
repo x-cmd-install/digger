@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 88132832,
       "digest": "sha256:b436f60d3d901168af55c908940055b1b020d06099fca775c496e2b8625d534f",
-      "download_count": 12,
+      "download_count": 13,
       "created_at": "2026-10-30T14:49:31Z",
       "updated_at": "2026-10-30T14:49:33Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/dgctl-darwin-amd64"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 84539490,
       "digest": "sha256:ae09623702b541a0ab09822312939d05faeb1f250ddd23964cdef6c229ce99dd",
-      "download_count": 14,
+      "download_count": 16,
       "created_at": "2026-10-30T14:49:57Z",
       "updated_at": "2026-10-30T14:50:01Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/dgctl-darwin-arm64"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 136239040,
       "digest": "sha256:1e3a6827d3d1c6f94261fdb10ecd7238667bc4ef3412a46a2ad4a437d93d71c5",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-10-30T14:50:33Z",
       "updated_at": "2026-10-30T14:50:39Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-api-darwin-amd64"
@@ -607,7 +607,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:4a26b3de9d86003586b6f55a62664af098071424a4fd1e50d41c53de49d18c10",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-10-30T14:50:40Z",
       "updated_at": "2026-10-30T14:50:40Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-api-darwin-amd64.sha256"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 130540658,
       "digest": "sha256:61946a409c7ce49f8a3f8c2f016827c0cee4172cdb752d445838c136b5e3df18",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-10-30T14:49:48Z",
       "updated_at": "2026-10-30T14:49:54Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-api-darwin-arm64"
@@ -679,7 +679,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:6570d6f8ccfad934cc98bcc6e372c969e02331885e9a5dd6a18790495386563f",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-10-30T14:49:55Z",
       "updated_at": "2026-10-30T14:49:55Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-api-darwin-arm64.sha256"
@@ -751,7 +751,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:0aeaf5d99ae7c7270f149391c1c3f5dc5e45b37e655a4ec499e0e7a204b91272",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-10-30T14:50:25Z",
       "updated_at": "2026-10-30T14:50:26Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-api-freebsd-386.sha256"
@@ -823,7 +823,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:49ca2944a00a00f882058bc858e0c81d65a24e4428a659193aadcc3b7a586048",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-10-30T14:50:29Z",
       "updated_at": "2026-10-30T14:50:29Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-api-freebsd-amd64.sha256"
@@ -895,7 +895,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:fdee982e12c85c637b0fd7e9f59193ca55acd2be1c174af25ee385b1013c6b51",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-10-30T14:50:24Z",
       "updated_at": "2026-10-30T14:50:24Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-api-freebsd-arm.sha256"
@@ -967,7 +967,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:c407f1ca2a503882bf4b48740647510dfc834c98d86adf8264f67f1bdadf6414",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-10-30T14:50:07Z",
       "updated_at": "2026-10-30T14:50:08Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-api-freebsd-arm64.sha256"
@@ -1039,7 +1039,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:10c2b93e3b9c80aca2590543874e51adc250a96abd1b5699b666e249092363f5",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-10-30T14:49:52Z",
       "updated_at": "2026-10-30T14:49:52Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-api-linux-386.sha256"
@@ -1111,7 +1111,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:56c0247d25405302239a2579b1ac33f90b1c1cedaf852741581acf98688f9203",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-10-30T14:50:37Z",
       "updated_at": "2026-10-30T14:50:37Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-api-linux-amd64.sha256"
@@ -1183,7 +1183,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:e7dfe4ea93d7b4828bb8861b28a72429c7db5ac82faa7e21a94c7f1c73695fbe",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-10-30T14:50:18Z",
       "updated_at": "2026-10-30T14:50:19Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-api-linux-arm.sha256"
@@ -1255,7 +1255,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:4c124a3b20c9c263dc389a39332b5dd2e726eaa0b95b4e2afff3cf6e02c0724f",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-10-30T14:50:03Z",
       "updated_at": "2026-10-30T14:50:03Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-api-linux-arm64.sha256"
@@ -1327,7 +1327,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:d0e9c9cf4493ab7c22689b4be088fb4574630fcaac67580d11c9718bd2afeeff",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-10-30T14:50:31Z",
       "updated_at": "2026-10-30T14:50:31Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-api-windows-386.exe.sha256"
@@ -1399,7 +1399,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:8f7afab28861de1b36de5f12ca57217308a61c75a46091dec34805b31fa5f0d0",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-10-30T14:50:39Z",
       "updated_at": "2026-10-30T14:50:39Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-api-windows-amd64.exe.sha256"
@@ -1471,7 +1471,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:741391a32fca1fbc13f893c94a6162049e29c3db5c7991506d6452310a752044",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-10-30T14:50:25Z",
       "updated_at": "2026-10-30T14:50:25Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-api-windows-arm.exe.sha256"
@@ -1543,7 +1543,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:a8b2d1ba787cac90e4bf9ac141847fbf04c83af194ddfcf0a1ecb3b916e08a52",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-10-30T14:50:31Z",
       "updated_at": "2026-10-30T14:50:31Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-api-windows-arm64.exe.sha256"
@@ -1579,7 +1579,7 @@
       "state": "uploaded",
       "size": 119725504,
       "digest": "sha256:ce9c363df067116b5d92379bc35a4849398a94ad322e1057d4b66b94bc60f713",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-10-30T14:50:03Z",
       "updated_at": "2026-10-30T14:50:08Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-darwin-amd64"
@@ -1615,7 +1615,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:96b9210a142e4b7d83f7d12d4c752d145951009e461f52c0dab1b6ddbb768461",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-10-30T14:50:09Z",
       "updated_at": "2026-10-30T14:50:09Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-darwin-amd64.sha256"
@@ -1651,7 +1651,7 @@
       "state": "uploaded",
       "size": 114063170,
       "digest": "sha256:4df8cf88e0cf7aec0dbcefefd4cea0714cb3e85718ca9b3a492306b4d67dfe76",
-      "download_count": 18,
+      "download_count": 20,
       "created_at": "2026-10-30T14:49:33Z",
       "updated_at": "2026-10-30T14:49:36Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-darwin-arm64"
@@ -1687,7 +1687,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:e21493e686221645214ad101ca826e764f5d4f5cf40aa9b19987e58912fd6844",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-10-30T14:49:37Z",
       "updated_at": "2026-10-30T14:49:37Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-darwin-arm64.sha256"
@@ -1759,7 +1759,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:22d33968dcf83c05ea9743333737d9c70a1b17b56ce1bd24a7c646fbd3730379",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-10-30T14:49:53Z",
       "updated_at": "2026-10-30T14:49:54Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-freebsd-386.sha256"
@@ -1831,7 +1831,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:b4a7f5b23c6b043f0f6136a8ea4631d7f328edece081ee4f6121a507d58f562b",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-10-30T14:49:49Z",
       "updated_at": "2026-10-30T14:49:49Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-freebsd-amd64.sha256"
@@ -1903,7 +1903,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:7c4df52b010ccdd1a466960dd9bed90325261f62351ff13a3872bfa37a0a20bc",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-10-30T14:49:39Z",
       "updated_at": "2026-10-30T14:49:40Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-freebsd-arm.sha256"
@@ -1975,7 +1975,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:cb33a97df3c8143e10f6b58b11110917aba3a2b74bbc319432d5b631fe119c7f",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-10-30T14:50:07Z",
       "updated_at": "2026-10-30T14:50:08Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-freebsd-arm64.sha256"
@@ -2047,7 +2047,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:7498adf3c8c1c28c4433e4ab98b9fd21685d468f703bab0626ceb031e06e9e03",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-10-30T14:50:16Z",
       "updated_at": "2026-10-30T14:50:16Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-linux-386.sha256"
@@ -2083,7 +2083,7 @@
       "state": "uploaded",
       "size": 115594797,
       "digest": "sha256:6bcd8466f153ad1d3211b82e3d26d58a73932aaf82ae591b09dfa1415d8b8d51",
-      "download_count": 1874,
+      "download_count": 2040,
       "created_at": "2026-10-30T14:49:44Z",
       "updated_at": "2026-10-30T14:49:48Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-linux-amd64"
@@ -2119,7 +2119,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:57fe33c4bbce5df43813843bccce3a559cf83bd0367b5901f28c75875696b5e7",
-      "download_count": 540,
+      "download_count": 624,
       "created_at": "2026-10-30T14:49:49Z",
       "updated_at": "2026-10-30T14:49:50Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-linux-amd64.sha256"
@@ -2191,7 +2191,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:1ad681bae9e4691a326031162968571a4c1b99e9a5249cef19b75a7a682ef3ad",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-10-30T14:49:42Z",
       "updated_at": "2026-10-30T14:49:43Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-linux-arm.sha256"
@@ -2227,7 +2227,7 @@
       "state": "uploaded",
       "size": 109110723,
       "digest": "sha256:44c40e8b33cb1b52d5a724f541d53c78ce45e136622470a9484203361a6dbf1b",
-      "download_count": 1891,
+      "download_count": 2032,
       "created_at": "2026-10-30T14:50:00Z",
       "updated_at": "2026-10-30T14:50:05Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-linux-arm64"
@@ -2263,7 +2263,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:3e1791667c91a26114705225e80f363bc00cc12b0c12d500ae9dad6f8166744b",
-      "download_count": 3,
+      "download_count": 4,
       "created_at": "2026-10-30T14:50:06Z",
       "updated_at": "2026-10-30T14:50:06Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-linux-arm64.sha256"
@@ -2299,7 +2299,7 @@
       "state": "uploaded",
       "size": 115594797,
       "digest": "sha256:6bcd8466f153ad1d3211b82e3d26d58a73932aaf82ae591b09dfa1415d8b8d51",
-      "download_count": 14951,
+      "download_count": 15912,
       "created_at": "2026-10-30T14:49:23Z",
       "updated_at": "2026-10-30T14:49:28Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-Linux-X64"
@@ -2335,7 +2335,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:57fe33c4bbce5df43813843bccce3a559cf83bd0367b5901f28c75875696b5e7",
-      "download_count": 184,
+      "download_count": 235,
       "created_at": "2026-10-30T14:49:28Z",
       "updated_at": "2026-10-30T14:49:29Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-Linux-X64.sha256"
@@ -2407,7 +2407,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:8076a390045b2c2599cc42dc710c50de4459f8f1b30f6721ded879887b1bf617",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-10-30T14:50:07Z",
       "updated_at": "2026-10-30T14:50:08Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-windows-386.exe.sha256"
@@ -2479,7 +2479,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:dd1e237d30211062c09e7f0d80ab055b79419c98fcb7bdd69f51bd4ca2d5d5d9",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-10-30T14:50:07Z",
       "updated_at": "2026-10-30T14:50:08Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-windows-amd64.exe.sha256"
@@ -2551,7 +2551,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:f2972d4f00ce33794273776f35595be2e4524efd09f5ee004e8f945d70a5a6f9",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-10-30T14:50:10Z",
       "updated_at": "2026-10-30T14:50:10Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-windows-arm.exe.sha256"
@@ -2623,7 +2623,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:ce0e02363c4218b5e394ae29e02b3c2396bbaab978a15d73b3ffa8e90bc145a3",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-10-30T14:49:48Z",
       "updated_at": "2026-10-30T14:49:48Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-windows-arm64.exe.sha256"
@@ -2659,7 +2659,7 @@
       "state": "uploaded",
       "size": 119868832,
       "digest": "sha256:75671679d37b786371297178c581b1fc1138f43c5ca423f9f03e04364a2c1508",
-      "download_count": 7,
+      "download_count": 8,
       "created_at": "2026-10-30T14:49:42Z",
       "updated_at": "2026-10-30T14:49:46Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-darwin-amd64"
@@ -2695,7 +2695,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:cb2922f6e6cb409d8aef84347bf8c13804a5c3926e59e3d2fe554e6c1999db6d",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-10-30T14:49:47Z",
       "updated_at": "2026-10-30T14:49:47Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-darwin-amd64.sha256"
@@ -2731,7 +2731,7 @@
       "state": "uploaded",
       "size": 114191106,
       "digest": "sha256:87485af708ec6b0ffa104f0f344cdccd3e71faf2c6f2cfdbe0c1988477761af8",
-      "download_count": 6,
+      "download_count": 7,
       "created_at": "2026-10-30T14:49:49Z",
       "updated_at": "2026-10-30T14:49:53Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-darwin-arm64"
@@ -2767,7 +2767,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:cb2008bdb3275b76d6d3caba61233ba899e176c2fbb52ad13df020aeb2f701d8",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-10-30T14:49:53Z",
       "updated_at": "2026-10-30T14:49:54Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-darwin-arm64.sha256"
@@ -2839,7 +2839,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:d0ba4d0e6134bd9bc52b0179cc7e4c473cbed67df683d5e654d71351c7efa24a",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-10-30T14:50:01Z",
       "updated_at": "2026-10-30T14:50:01Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-freebsd-386.sha256"
@@ -2911,7 +2911,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:89b71cf0b6e7962336fe92f9410bf29e39c5f826d10854355566cf0bbbadbd72",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-10-30T14:49:30Z",
       "updated_at": "2026-10-30T14:49:30Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-freebsd-amd64.sha256"
@@ -2983,7 +2983,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:605366d1839b5798badf6718ed3f165fe8ff8b29e66716bd51bf0e1d10c79cdb",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-10-30T14:50:00Z",
       "updated_at": "2026-10-30T14:50:00Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-freebsd-arm.sha256"
@@ -3055,7 +3055,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:57649473312070fcdd817906926231487d1756ecb866145023c4c6e766df57c4",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-10-30T14:49:43Z",
       "updated_at": "2026-10-30T14:49:44Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-freebsd-arm64.sha256"
@@ -3127,7 +3127,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:e4cb023b7dbcc02b219a99e7101b8de899a75295bca5dae40846d6f3891edf61",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-10-30T14:50:01Z",
       "updated_at": "2026-10-30T14:50:01Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-linux-386.sha256"
@@ -3199,7 +3199,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:986afe974274bb058db4c14db2d689024707cb1a0145caeb024816a86dc55ebd",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-10-30T14:50:39Z",
       "updated_at": "2026-10-30T14:50:39Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-linux-amd64.sha256"
@@ -3271,7 +3271,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:f4c8d3432372d4ac66d4d5d9a7dd47f343259c038ee6e12d4993cc1ab8c90f02",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-10-30T14:49:43Z",
       "updated_at": "2026-10-30T14:49:43Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-linux-arm.sha256"
@@ -3343,7 +3343,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:1051a12babafff2087ab389417506b3eb4975425d7184aef37dedf2d375101c1",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-10-30T14:50:06Z",
       "updated_at": "2026-10-30T14:50:44Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-linux-arm64.sha256"
@@ -3379,7 +3379,7 @@
       "state": "uploaded",
       "size": 115726147,
       "digest": "sha256:00729485d082ae446827cd6dd0d3eefdacacd555ea91159ad5c42250b8d9fabc",
-      "download_count": 4959,
+      "download_count": 5113,
       "created_at": "2026-10-30T14:49:49Z",
       "updated_at": "2026-10-30T14:49:55Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-Linux-X64"
@@ -3415,7 +3415,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:986afe974274bb058db4c14db2d689024707cb1a0145caeb024816a86dc55ebd",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-10-30T14:49:56Z",
       "updated_at": "2026-10-30T14:49:56Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-Linux-X64.sha256"
@@ -3487,7 +3487,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:3f4891f06615c6fd0992b263edbd51e23a62771c58ec4d0ad7dee53421a7689b",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-10-30T14:50:15Z",
       "updated_at": "2026-10-30T14:50:15Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-windows-386.exe.sha256"
@@ -3559,7 +3559,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:aa7b36df1c0ecac05c943101b88c8b35f70bff756c87c3620fbc1cc20e24728f",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-10-30T14:49:47Z",
       "updated_at": "2026-10-30T14:49:47Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-windows-amd64.exe.sha256"
@@ -3631,7 +3631,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:0ae3c6827efebe1ae328dcb64b4b0b9d003d7a6da38cee4269dba5f1bebc9513",
-      "download_count": 1,
+      "download_count": 2,
       "created_at": "2026-10-30T14:49:54Z",
       "updated_at": "2026-10-30T14:49:54Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-windows-arm.exe.sha256"
@@ -3703,7 +3703,7 @@
       "state": "uploaded",
       "size": 65,
       "digest": "sha256:8f5d17a02bdbf59112f0a3a4883cb53895b4d2d18ee125b6f6983242135cfc7f",
-      "download_count": 2,
+      "download_count": 3,
       "created_at": "2026-10-30T14:49:40Z",
       "updated_at": "2026-10-30T14:49:41Z",
       "browser_download_url": "https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-windows-arm64.exe.sha256"
