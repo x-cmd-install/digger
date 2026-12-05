@@ -14,15 +14,15 @@ x install digger
 
 ## Code insight
 
-Total: **120,808** lines of code across **736** files in the top 5 languages.
+Total: **120,881** lines of code across **736** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Go | 67,791 | 5,613 | 11,056 | 449 |
 | Json | 25,777 | 0 | 12 | 25 |
 | Tsx | 9,821 | 154 | 988 | 116 |
+| Yaml | 4,204 | 609 | 345 | 86 |
 | TypeScript | 4,173 | 315 | 594 | 60 |
-| Yaml | 4,131 | 603 | 340 | 86 |
 
 ## OpenSSF Scorecard
 
@@ -42,146 +42,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v0.6.155` (2026-10-30)
-- **Last commit**: 2026-11-16
-- **Assets in release**: 103
+- **Latest**: `sandbox-sidecar/v0.1.0.7` (2026-12-04)
+- **Last commit**: 2026-12-04
 
 ## Popularity
 
-- **Stars**: 5,090 · **Forks**: 616 · **Open issues**: 654 · **Contributors**: 84
+- **Stars**: 5,092 · **Forks**: 616 · **Open issues**: 654 · **Contributors**: 84
 
 ## Totals (cumulative)
 
-- **Releases**: 446 · **Merged PRs**: 1735 · **Open PRs**: 88 · **Closed issues**: 222 · **Open issues**: 432 · **Commits**: 2967
+- **Releases**: 447 · **Merged PRs**: 1737 · **Open PRs**: 87 · **Closed issues**: 222 · **Open issues**: 432 · **Commits**: 2969
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 1 | 5 | 1 | 0 | 1 |
-| last60d | 2026-10-05 | 3 | 5 | 19 | 1 | 12 | 5 |
-| 90d | 2026-09-05 | 7 | 9 | 27 | 5 | 18 | 11 |
-| last180d | 2026-06-07 | 10 | 13 | 38 | 5 | 32 | 14 |
-| 360d | 2025-12-09 | 51 | 76 | 72 | 14 | 54 | 71 |
-| last720d | 2024-12-14 | 100 | 506 | 87 | 44 | 158 | 644 |
-
-## Release assets
-
-| Asset | Size | Target |
-|-------|-----:|--------|
-| [dgctl-darwin-amd64](https://github.com/diggerhq/digger/releases/download/v0.6.155/dgctl-darwin-amd64) | 84.1 MiB | `native/darwin/x64` |
-| [dgctl-darwin-arm64](https://github.com/diggerhq/digger/releases/download/v0.6.155/dgctl-darwin-arm64) | 80.6 MiB | `native/darwin/arm64` |
-| [dgctl-freebsd-386](https://github.com/diggerhq/digger/releases/download/v0.6.155/dgctl-freebsd-386) | 76.9 MiB | `other` |
-| [dgctl-freebsd-amd64](https://github.com/diggerhq/digger/releases/download/v0.6.155/dgctl-freebsd-amd64) | 81.6 MiB | `other` |
-| [dgctl-freebsd-arm](https://github.com/diggerhq/digger/releases/download/v0.6.155/dgctl-freebsd-arm) | 76.4 MiB | `other` |
-| [dgctl-freebsd-arm64](https://github.com/diggerhq/digger/releases/download/v0.6.155/dgctl-freebsd-arm64) | 77.5 MiB | `other` |
-| [dgctl-linux-386](https://github.com/diggerhq/digger/releases/download/v0.6.155/dgctl-linux-386) | 77.5 MiB | `other` |
-| [dgctl-linux-amd64](https://github.com/diggerhq/digger/releases/download/v0.6.155/dgctl-linux-amd64) | 81.7 MiB | `native/linux/x64` |
-| [dgctl-linux-arm](https://github.com/diggerhq/digger/releases/download/v0.6.155/dgctl-linux-arm) | 76.5 MiB | `native/linux/arm` |
-| [dgctl-linux-arm64](https://github.com/diggerhq/digger/releases/download/v0.6.155/dgctl-linux-arm64) | 77.7 MiB | `native/linux/arm64` |
-| [dgctl-windows-386](https://github.com/diggerhq/digger/releases/download/v0.6.155/dgctl-windows-386) | 79.1 MiB | `native/win/x64` |
-| [dgctl-windows-amd64](https://github.com/diggerhq/digger/releases/download/v0.6.155/dgctl-windows-amd64) | 82.6 MiB | `native/win/x64` |
-| [dgctl-windows-arm](https://github.com/diggerhq/digger/releases/download/v0.6.155/dgctl-windows-arm) | 77.8 MiB | `native/win/x64` |
-| [dgctl-windows-arm64](https://github.com/diggerhq/digger/releases/download/v0.6.155/dgctl-windows-arm64) | 77.9 MiB | `native/win/arm64` |
-| [digger-api-darwin-amd64](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-api-darwin-amd64) | 129.9 MiB | `native/darwin/x64` |
-| [digger-api-darwin-amd64.sha256](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-api-darwin-amd64.sha256) | 65 B | `native/darwin/x64` |
-| [digger-api-darwin-arm64](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-api-darwin-arm64) | 124.5 MiB | `native/darwin/arm64` |
-| [digger-api-darwin-arm64.sha256](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-api-darwin-arm64.sha256) | 65 B | `native/darwin/arm64` |
-| [digger-api-freebsd-386](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-api-freebsd-386) | 118.4 MiB | `other` |
-| [digger-api-freebsd-386.sha256](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-api-freebsd-386.sha256) | 65 B | `other` |
-| [digger-api-freebsd-amd64](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-api-freebsd-amd64) | 125.6 MiB | `other` |
-| [digger-api-freebsd-amd64.sha256](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-api-freebsd-amd64.sha256) | 65 B | `other` |
-| [digger-api-freebsd-arm](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-api-freebsd-arm) | 117.5 MiB | `other` |
-| [digger-api-freebsd-arm.sha256](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-api-freebsd-arm.sha256) | 65 B | `other` |
-| [digger-api-freebsd-arm64](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-api-freebsd-arm64) | 119.3 MiB | `other` |
-| [digger-api-freebsd-arm64.sha256](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-api-freebsd-arm64.sha256) | 65 B | `other` |
-| [digger-api-linux-386](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-api-linux-386) | 119.3 MiB | `other` |
-| [digger-api-linux-386.sha256](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-api-linux-386.sha256) | 65 B | `other` |
-| [digger-api-linux-amd64](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-api-linux-amd64) | 125.8 MiB | `native/linux/x64` |
-| [digger-api-linux-amd64.sha256](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-api-linux-amd64.sha256) | 65 B | `native/linux/x64` |
-| [digger-api-linux-arm](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-api-linux-arm) | 117.8 MiB | `native/linux/arm` |
-| [digger-api-linux-arm.sha256](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-api-linux-arm.sha256) | 65 B | `native/linux/arm` |
-| [digger-api-linux-arm64](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-api-linux-arm64) | 119.4 MiB | `native/linux/arm64` |
-| [digger-api-linux-arm64.sha256](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-api-linux-arm64.sha256) | 65 B | `native/linux/arm64` |
-| [digger-api-windows-386.exe](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-api-windows-386.exe) | 121.8 MiB | `native/win/x64` |
-| [digger-api-windows-386.exe.sha256](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-api-windows-386.exe.sha256) | 65 B | `native/win/x64` |
-| [digger-api-windows-amd64.exe](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-api-windows-amd64.exe) | 127.1 MiB | `native/win/x64` |
-| [digger-api-windows-amd64.exe.sha256](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-api-windows-amd64.exe.sha256) | 65 B | `native/win/x64` |
-| [digger-api-windows-arm.exe](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-api-windows-arm.exe) | 119.7 MiB | `native/win/x64` |
-| [digger-api-windows-arm.exe.sha256](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-api-windows-arm.exe.sha256) | 65 B | `native/win/x64` |
-| [digger-api-windows-arm64.exe](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-api-windows-arm64.exe) | 119.6 MiB | `native/win/arm64` |
-| [digger-api-windows-arm64.exe.sha256](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-api-windows-arm64.exe.sha256) | 65 B | `native/win/arm64` |
-| [digger-cli-darwin-amd64](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-darwin-amd64) | 114.2 MiB | `native/darwin/x64` |
-| [digger-cli-darwin-amd64.sha256](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-darwin-amd64.sha256) | 65 B | `native/darwin/x64` |
-| [digger-cli-darwin-arm64](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-darwin-arm64) | 108.8 MiB | `native/darwin/arm64` |
-| [digger-cli-darwin-arm64.sha256](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-darwin-arm64.sha256) | 65 B | `native/darwin/arm64` |
-| [digger-cli-freebsd-386](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-freebsd-386) | 102.5 MiB | `other` |
-| [digger-cli-freebsd-386.sha256](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-freebsd-386.sha256) | 65 B | `other` |
-| [digger-cli-freebsd-amd64](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-freebsd-amd64) | 110.1 MiB | `other` |
-| [digger-cli-freebsd-amd64.sha256](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-freebsd-amd64.sha256) | 65 B | `other` |
-| [digger-cli-freebsd-arm](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-freebsd-arm) | 101.5 MiB | `other` |
-| [digger-cli-freebsd-arm.sha256](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-freebsd-arm.sha256) | 65 B | `other` |
-| [digger-cli-freebsd-arm64](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-freebsd-arm64) | 103.8 MiB | `other` |
-| [digger-cli-freebsd-arm64.sha256](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-freebsd-arm64.sha256) | 65 B | `other` |
-| [digger-cli-linux-386](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-linux-386) | 103.3 MiB | `other` |
-| [digger-cli-linux-386.sha256](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-linux-386.sha256) | 65 B | `other` |
-| [digger-cli-linux-amd64](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-linux-amd64) | 110.2 MiB | `native/linux/x64` |
-| [digger-cli-linux-amd64.sha256](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-linux-amd64.sha256) | 65 B | `native/linux/x64` |
-| [digger-cli-linux-arm](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-linux-arm) | 101.8 MiB | `native/linux/arm` |
-| [digger-cli-linux-arm.sha256](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-linux-arm.sha256) | 65 B | `native/linux/arm` |
-| [digger-cli-linux-arm64](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-linux-arm64) | 104.1 MiB | `native/linux/arm64` |
-| [digger-cli-linux-arm64.sha256](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-linux-arm64.sha256) | 65 B | `native/linux/arm64` |
-| [digger-cli-Linux-X64](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-Linux-X64) | 110.2 MiB | `other` |
-| [digger-cli-Linux-X64.sha256](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-Linux-X64.sha256) | 65 B | `other` |
-| [digger-cli-windows-386.exe](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-windows-386.exe) | 105.5 MiB | `native/win/x64` |
-| [digger-cli-windows-386.exe.sha256](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-windows-386.exe.sha256) | 65 B | `native/win/x64` |
-| [digger-cli-windows-amd64.exe](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-windows-amd64.exe) | 111.4 MiB | `native/win/x64` |
-| [digger-cli-windows-amd64.exe.sha256](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-windows-amd64.exe.sha256) | 65 B | `native/win/x64` |
-| [digger-cli-windows-arm.exe](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-windows-arm.exe) | 103.5 MiB | `native/win/x64` |
-| [digger-cli-windows-arm.exe.sha256](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-windows-arm.exe.sha256) | 65 B | `native/win/x64` |
-| [digger-cli-windows-arm64.exe](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-windows-arm64.exe) | 104.3 MiB | `native/win/arm64` |
-| [digger-cli-windows-arm64.exe.sha256](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-cli-windows-arm64.exe.sha256) | 65 B | `native/win/arm64` |
-| [digger-ee-cli-darwin-amd64](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-darwin-amd64) | 114.3 MiB | `native/darwin/x64` |
-| [digger-ee-cli-darwin-amd64.sha256](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-darwin-amd64.sha256) | 65 B | `native/darwin/x64` |
-| [digger-ee-cli-darwin-arm64](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-darwin-arm64) | 108.9 MiB | `native/darwin/arm64` |
-| [digger-ee-cli-darwin-arm64.sha256](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-darwin-arm64.sha256) | 65 B | `native/darwin/arm64` |
-| [digger-ee-cli-freebsd-386](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-freebsd-386) | 102.7 MiB | `other` |
-| [digger-ee-cli-freebsd-386.sha256](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-freebsd-386.sha256) | 65 B | `other` |
-| [digger-ee-cli-freebsd-amd64](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-freebsd-amd64) | 110.2 MiB | `other` |
-| [digger-ee-cli-freebsd-amd64.sha256](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-freebsd-amd64.sha256) | 65 B | `other` |
-| [digger-ee-cli-freebsd-arm](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-freebsd-arm) | 101.7 MiB | `other` |
-| [digger-ee-cli-freebsd-arm.sha256](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-freebsd-arm.sha256) | 65 B | `other` |
-| [digger-ee-cli-freebsd-arm64](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-freebsd-arm64) | 104.0 MiB | `other` |
-| [digger-ee-cli-freebsd-arm64.sha256](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-freebsd-arm64.sha256) | 65 B | `other` |
-| [digger-ee-cli-linux-386](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-linux-386) | 103.4 MiB | `other` |
-| [digger-ee-cli-linux-386.sha256](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-linux-386.sha256) | 65 B | `other` |
-| [digger-ee-cli-linux-amd64](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-linux-amd64) | 110.4 MiB | `native/linux/x64` |
-| [digger-ee-cli-linux-amd64.sha256](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-linux-amd64.sha256) | 65 B | `native/linux/x64` |
-| [digger-ee-cli-linux-arm](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-linux-arm) | 101.9 MiB | `native/linux/arm` |
-| [digger-ee-cli-linux-arm.sha256](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-linux-arm.sha256) | 65 B | `native/linux/arm` |
-| [digger-ee-cli-linux-arm64](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-linux-arm64) | 104.2 MiB | `native/linux/arm64` |
-| [digger-ee-cli-linux-arm64.sha256](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-linux-arm64.sha256) | 65 B | `native/linux/arm64` |
-| [digger-ee-cli-Linux-X64](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-Linux-X64) | 110.4 MiB | `other` |
-| [digger-ee-cli-Linux-X64.sha256](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-Linux-X64.sha256) | 65 B | `other` |
-| [digger-ee-cli-windows-386.exe](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-windows-386.exe) | 105.6 MiB | `native/win/x64` |
-| [digger-ee-cli-windows-386.exe.sha256](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-windows-386.exe.sha256) | 65 B | `native/win/x64` |
-| [digger-ee-cli-windows-amd64.exe](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-windows-amd64.exe) | 111.5 MiB | `native/win/x64` |
-| [digger-ee-cli-windows-amd64.exe.sha256](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-windows-amd64.exe.sha256) | 65 B | `native/win/x64` |
-| [digger-ee-cli-windows-arm.exe](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-windows-arm.exe) | 103.6 MiB | `native/win/x64` |
-| [digger-ee-cli-windows-arm.exe.sha256](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-windows-arm.exe.sha256) | 65 B | `native/win/x64` |
-| [digger-ee-cli-windows-arm64.exe](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-windows-arm64.exe) | 104.4 MiB | `native/win/arm64` |
-| [digger-ee-cli-windows-arm64.exe.sha256](https://github.com/diggerhq/digger/releases/download/v0.6.155/digger-ee-cli-windows-arm64.exe.sha256) | 65 B | `native/win/arm64` |
-| [LICENSE](https://github.com/diggerhq/digger/releases/download/v0.6.155/LICENSE) | 1.0 KiB | `other` |
-
-## Distribution status
-
-Reported by **33** distros on [repology.org](https://repology.org/project/digger). **2** are ✅ on the latest upstream release, **30** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.9.1` | ⚠️ outdated |
-| Debian 14 | `2.9.1` | ⚠️ outdated |
-| Fedora rawhide | `2.6.1` | ⚠️ outdated |
+| 30d | 2026-11-05 | 1 | 3 | 4 | 1 | 0 | 3 |
+| last60d | 2026-10-06 | 4 | 6 | 14 | 1 | 11 | 7 |
+| 90d | 2026-09-06 | 8 | 11 | 26 | 5 | 18 | 13 |
+| last180d | 2026-06-08 | 11 | 15 | 37 | 5 | 32 | 16 |
+| 360d | 2025-12-10 | 51 | 78 | 71 | 14 | 53 | 73 |
+| last720d | 2024-12-15 | 100 | 508 | 86 | 44 | 158 | 646 |
 
 ## Improve this data
 
@@ -192,4 +73,4 @@ Install metadata for digger lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:30:37Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:48:14Z._
