@@ -42,6 +42,20 @@
     - chris_l@aur
   licenses:
     - GPL
+- repo: aur
+  srcname: digger-git
+  binname: digger-git
+  visiblename: digger-git
+  version: r644.17a032d
+  origversion: r644.17a032d-1
+  status: rolling
+  summary: Classic 1983 arcade mining game, remastered fork with SDL2 and SIP network play (git)
+  maintainers:
+    - directrix1@aur
+  licenses:
+    - beerware
+    - BSD-2-Clause
+    - GPL-2.0-only
 - repo: debian_14
   subrepo: forky/main
   srcname: digger
@@ -214,20 +228,6 @@
     - GPL-2
   categories:
     - games-arcade
-- repo: slitaz_x86_64
-  srcname: digger
-  binname: digger
-  visiblename: digger
-  version: "20220123"
-  origversion: null
-  status: newest
-  summary: Boulderdash in HTML5 and JavaScript
-  maintainers:
-    - pascal.bellard@slitaz.org
-  licenses:
-    - unknown
-  categories:
-    - games
 - repo: liguros_develop
   srcname: games-arcade/digger
   visiblename: games-arcade/digger
@@ -404,6 +404,20 @@
   categories:
     - games
 - repo: slitaz_i486
+  srcname: digger
+  binname: digger
+  visiblename: digger
+  version: "20220123"
+  origversion: null
+  status: newest
+  summary: Boulderdash in HTML5 and JavaScript
+  maintainers:
+    - pascal.bellard@slitaz.org
+  licenses:
+    - unknown
+  categories:
+    - games
+- repo: slitaz_x86_64
   srcname: digger
   binname: digger
   visiblename: digger
