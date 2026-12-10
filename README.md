@@ -14,11 +14,11 @@ x install digger
 
 ## Code insight
 
-Total: **120,881** lines of code across **736** files in the top 5 languages.
+Total: **121,430** lines of code across **745** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 67,791 | 5,613 | 11,056 | 449 |
+| Go | 68,340 | 5,646 | 11,165 | 458 |
 | Json | 25,777 | 0 | 12 | 25 |
 | Tsx | 9,821 | 154 | 988 | 116 |
 | Yaml | 4,204 | 609 | 345 | 86 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `sandbox-sidecar/v0.1.0.7` (2026-12-04)
-- **Last commit**: 2026-12-04
+- **Latest**: `backend-ee/v0.1.7.37` (2026-12-10)
+- **Last commit**: 2026-12-10
 
 ## Popularity
 
-- **Stars**: 5,099 · **Forks**: 616 · **Open issues**: 654 · **Contributors**: 84
+- **Stars**: 5,105 · **Forks**: 617 · **Open issues**: 654 · **Contributors**: 84
 
 ## Totals (cumulative)
 
-- **Releases**: 447 · **Merged PRs**: 1737 · **Open PRs**: 87 · **Closed issues**: 222 · **Open issues**: 432 · **Commits**: 2969
+- **Releases**: 453 · **Merged PRs**: 1741 · **Open PRs**: 85 · **Closed issues**: 222 · **Open issues**: 432 · **Commits**: 2973
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 1 | 3 | 2 | 1 | 0 | 3 |
-| last60d | 2026-10-10 | 2 | 5 | 13 | 1 | 10 | 5 |
-| 90d | 2026-09-10 | 8 | 10 | 26 | 5 | 18 | 9 |
-| last180d | 2026-06-12 | 11 | 14 | 37 | 5 | 32 | 15 |
-| 360d | 2025-12-14 | 51 | 77 | 69 | 14 | 53 | 71 |
-| last720d | 2024-12-19 | 100 | 505 | 86 | 44 | 158 | 642 |
+| 30d | 2026-11-10 | 7 | 3 | 4 | 1 | 0 | 7 |
+| last60d | 2026-10-11 | 8 | 3 | 15 | 1 | 10 | 9 |
+| 90d | 2026-09-11 | 13 | 14 | 24 | 4 | 18 | 13 |
+| last180d | 2026-06-13 | 17 | 18 | 35 | 5 | 32 | 19 |
+| 360d | 2025-12-15 | 57 | 81 | 67 | 14 | 53 | 75 |
+| last720d | 2024-12-20 | 100 | 508 | 84 | 43 | 158 | 646 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for digger lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:21:45Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:32:13Z._
