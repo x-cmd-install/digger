@@ -1,9 +1,9 @@
 {
-  "url": "https://api.github.com/repos/diggerhq/digger/releases/469383150",
-  "assets_url": "https://api.github.com/repos/diggerhq/digger/releases/469383150/assets",
-  "upload_url": "https://uploads.github.com/repos/diggerhq/digger/releases/469383150/assets{?name,label}",
-  "html_url": "https://github.com/diggerhq/digger/releases/tag/sandbox-sidecar/v0.1.0.7",
-  "id": 469383150,
+  "url": "https://api.github.com/repos/diggerhq/digger/releases/476628986",
+  "assets_url": "https://api.github.com/repos/diggerhq/digger/releases/476628986/assets",
+  "upload_url": "https://uploads.github.com/repos/diggerhq/digger/releases/476628986/assets{?name,label}",
+  "html_url": "https://github.com/diggerhq/digger/releases/tag/backend-ee/v0.1.7.37",
+  "id": 476628986,
   "author": {
     "login": "github-actions[bot]",
     "id": 41898282,
@@ -25,20 +25,20 @@
     "user_view_type": "public",
     "site_admin": false
   },
-  "node_id": "RE_kwDOJB7B4s4b-jfu",
-  "tag_name": "sandbox-sidecar/v0.1.0.7",
+  "node_id": "RE_kwDOJB7B4s4caMf6",
+  "tag_name": "backend-ee/v0.1.7.37",
   "target_commitish": "develop",
-  "name": "Sandbox Sidecar v0.1.0.7",
+  "name": "Digger Backend EE v0.1.7.37",
   "draft": false,
   "immutable": false,
   "prerelease": false,
-  "created_at": "2026-12-04T15:54:42Z",
-  "updated_at": "2026-12-04T15:57:16Z",
-  "published_at": "2026-12-04T15:57:16Z",
+  "created_at": "2026-12-10T11:54:52Z",
+  "updated_at": "2026-12-10T12:20:59Z",
+  "published_at": "2026-12-10T12:20:59Z",
   "assets": [
 
   ],
-  "tarball_url": "https://api.github.com/repos/diggerhq/digger/tarball/sandbox-sidecar/v0.1.0.7",
-  "zipball_url": "https://api.github.com/repos/diggerhq/digger/zipball/sandbox-sidecar/v0.1.0.7",
-  "body": "## Sandbox Sidecar v0.1.0.7\n\nNode.js service for managing E2B sandboxes for remote Terraform/OpenTofu execution.\n\n### Docker Image\n```bash\ndocker pull ghcr.io/diggerhq/sandbox-sidecar:v0.1.0.7\n```\n"
+  "tarball_url": "https://api.github.com/repos/diggerhq/digger/tarball/backend-ee/v0.1.7.37",
+  "zipball_url": "https://api.github.com/repos/diggerhq/digger/zipball/backend-ee/v0.1.7.37",
+  "body": "## Digger Backend (Enterprise Edition) v0.1.7.37\n\nTerraform orchestration service with advanced features and multi-VCS support.\n\n### Docker Image\n```bash\ndocker pull ghcr.io/diggerhq/digger/digger-backend-ee:v0.1.7.37\n```\n"
 }
