@@ -1,3 +1,15 @@
+- repo: pkgsrc_2026_2
+  srcname: games/digger
+  binname: digger
+  visiblename: games/digger
+  version: "20020314"
+  origversion: 20020314nb8
+  status: outdated
+  summary: Digger Remastered
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - games
 - repo: alt_p11
   srcname: digger
   binnames:
@@ -14,6 +26,18 @@
     - Distributable
   categories:
     - Games/Arcade
+- repo: pkgsrc_2026_3
+  srcname: games/digger
+  binname: digger
+  visiblename: games/digger
+  version: "20020314"
+  origversion: 20020314nb8
+  status: outdated
+  summary: Digger Remastered
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - games
 - repo: altsisyphus
   srcname: digger
   binnames:
@@ -307,30 +331,6 @@
   summary: Classic arcade game
   categories:
     - game/misc
-- repo: pkgsrc_2026_2
-  srcname: games/digger
-  binname: digger
-  visiblename: games/digger
-  version: "20020314"
-  origversion: 20020314nb8
-  status: outdated
-  summary: Digger Remastered
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - games
-- repo: pkgsrc_2026_3
-  srcname: games/digger
-  binname: digger
-  visiblename: games/digger
-  version: "20020314"
-  origversion: 20020314nb8
-  status: outdated
-  summary: Digger Remastered
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - games
 - repo: pkgsrc_current
   srcname: games/digger
   binname: digger
