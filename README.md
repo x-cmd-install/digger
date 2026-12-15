@@ -47,22 +47,32 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,117 · **Forks**: 618 · **Open issues**: 654 · **Contributors**: 84
+- **Stars**: 5,119 · **Forks**: 618 · **Open issues**: 655 · **Contributors**: 84
 
 ## Totals (cumulative)
 
-- **Releases**: 453 · **Merged PRs**: 1741 · **Open PRs**: 85 · **Closed issues**: 222 · **Open issues**: 432 · **Commits**: 2973
+- **Releases**: 453 · **Merged PRs**: 1741 · **Open PRs**: 85 · **Closed issues**: 222 · **Open issues**: 433 · **Commits**: 2973
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 7 | 3 | 3 | 1 | 0 | 6 |
-| last60d | 2026-10-15 | 8 | 3 | 14 | 1 | 9 | 9 |
-| 90d | 2026-09-15 | 12 | 12 | 23 | 4 | 17 | 12 |
-| last180d | 2026-06-17 | 17 | 18 | 33 | 5 | 29 | 19 |
-| 360d | 2025-12-19 | 56 | 78 | 67 | 14 | 52 | 74 |
-| last720d | 2024-12-24 | 100 | 507 | 84 | 43 | 158 | 644 |
+| 30d | 2026-11-15 | 7 | 3 | 3 | 1 | 1 | 6 |
+| last60d | 2026-10-16 | 8 | 3 | 14 | 1 | 10 | 9 |
+| 90d | 2026-09-16 | 11 | 12 | 23 | 3 | 17 | 12 |
+| last180d | 2026-06-18 | 17 | 18 | 33 | 5 | 30 | 19 |
+| 360d | 2025-12-20 | 54 | 78 | 67 | 14 | 53 | 74 |
+| last720d | 2024-12-25 | 100 | 507 | 84 | 43 | 159 | 644 |
+
+## Distribution status
+
+Reported by **34** distros on [repology.org](https://repology.org/project/digger). **2** are ✅ on the latest upstream release, **30** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `2.9.1` | ⚠️ outdated |
+| Debian 14 | `2.9.1` | ⚠️ outdated |
+| Fedora rawhide | `2.6.1` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -73,4 +83,4 @@ Install metadata for digger lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T14:24:05Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T19:31:29Z._
