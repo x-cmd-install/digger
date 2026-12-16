@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,119 · **Forks**: 618 · **Open issues**: 655 · **Contributors**: 84
+- **Stars**: 5,119 · **Forks**: 617 · **Open issues**: 655 · **Contributors**: 84
 
 ## Totals (cumulative)
 
@@ -57,22 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 7 | 3 | 3 | 1 | 1 | 6 |
-| last60d | 2026-10-16 | 8 | 3 | 14 | 1 | 10 | 9 |
-| 90d | 2026-09-16 | 11 | 12 | 23 | 3 | 17 | 12 |
-| last180d | 2026-06-18 | 17 | 18 | 33 | 5 | 30 | 19 |
-| 360d | 2025-12-20 | 54 | 78 | 67 | 14 | 53 | 74 |
-| last720d | 2024-12-25 | 100 | 507 | 84 | 43 | 159 | 644 |
-
-## Distribution status
-
-Reported by **34** distros on [repology.org](https://repology.org/project/digger). **2** are ✅ on the latest upstream release, **30** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.9.1` | ⚠️ outdated |
-| Debian 14 | `2.9.1` | ⚠️ outdated |
-| Fedora rawhide | `2.6.1` | ⚠️ outdated |
+| 30d | 2026-11-16 | 7 | 2 | 3 | 1 | 1 | 6 |
+| last60d | 2026-10-17 | 8 | 3 | 14 | 1 | 10 | 9 |
+| 90d | 2026-09-17 | 11 | 12 | 22 | 3 | 17 | 12 |
+| last180d | 2026-06-19 | 17 | 18 | 33 | 5 | 30 | 19 |
+| 360d | 2025-12-21 | 54 | 78 | 67 | 14 | 53 | 74 |
+| last720d | 2024-12-26 | 100 | 506 | 84 | 43 | 159 | 644 |
 
 ## Improve this data
 
@@ -83,4 +73,4 @@ Install metadata for digger lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:31:29Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T12:28:25Z._
