@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 7 | 1 | 4 | 0 | 5 | 6 |
-| last60d | 2026-10-26 | 8 | 3 | 14 | 1 | 14 | 7 |
-| 90d | 2026-09-26 | 11 | 12 | 21 | 3 | 21 | 12 |
-| last180d | 2026-06-28 | 17 | 17 | 34 | 5 | 33 | 18 |
-| 360d | 2025-12-30 | 54 | 76 | 67 | 14 | 57 | 74 |
-| last720d | 2025-01-04 | 100 | 501 | 85 | 43 | 163 | 638 |
+| 30d | 2026-11-26 | 7 | 1 | 4 | 0 | 5 | 6 |
+| last60d | 2026-10-27 | 8 | 3 | 13 | 1 | 14 | 7 |
+| 90d | 2026-09-27 | 11 | 12 | 21 | 3 | 21 | 12 |
+| last180d | 2026-06-29 | 16 | 17 | 34 | 5 | 33 | 18 |
+| 360d | 2025-12-31 | 54 | 75 | 67 | 14 | 57 | 74 |
+| last720d | 2025-01-05 | 100 | 501 | 85 | 43 | 163 | 638 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for digger lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T05:49:40Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:45:51Z._
