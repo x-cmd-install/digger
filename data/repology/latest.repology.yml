@@ -1,15 +1,12 @@
-- repo: pkgsrc_2026_2
-  srcname: games/digger
-  binname: digger
-  visiblename: games/digger
-  version: "20020314"
-  origversion: 20020314nb8
+- repo: os4depot
+  binname: game/misc/digger.lha
+  visiblename: digger.lha
+  version: JP20140213
+  origversion: null
   status: outdated
-  summary: Digger Remastered
-  maintainers:
-    - pkgsrc-users@netbsd.org
+  summary: Classic arcade game
   categories:
-    - games
+    - game/misc
 - repo: alt_p11
   srcname: digger
   binnames:
@@ -26,18 +23,6 @@
     - Distributable
   categories:
     - Games/Arcade
-- repo: pkgsrc_2026_3
-  srcname: games/digger
-  binname: digger
-  visiblename: games/digger
-  version: "20020314"
-  origversion: 20020314nb8
-  status: outdated
-  summary: Digger Remastered
-  maintainers:
-    - pkgsrc-users@netbsd.org
-  categories:
-    - games
 - repo: altsisyphus
   srcname: digger
   binnames:
@@ -322,15 +307,30 @@
     - GPL-2.0+
   categories:
     - Amusements/Games/Action/Arcade
-- repo: os4depot
-  binname: game/misc/digger.lha
-  visiblename: digger.lha
-  version: JP20140213
-  origversion: null
+- repo: pkgsrc_2026_2
+  srcname: games/digger
+  binname: digger
+  visiblename: games/digger
+  version: "20020314"
+  origversion: 20020314nb8
   status: outdated
-  summary: Classic arcade game
+  summary: Digger Remastered
+  maintainers:
+    - pkgsrc-users@netbsd.org
   categories:
-    - game/misc
+    - games
+- repo: pkgsrc_2026_3
+  srcname: games/digger
+  binname: digger
+  visiblename: games/digger
+  version: "20020314"
+  origversion: 20020314nb8
+  status: outdated
+  summary: Digger Remastered
+  maintainers:
+    - pkgsrc-users@netbsd.org
+  categories:
+    - games
 - repo: pkgsrc_current
   srcname: games/digger
   binname: digger
@@ -459,3 +459,29 @@
     - jbicha@ubuntu.com
   categories:
     - universe/utils
+- repo: vaur
+  srcname: digger
+  binname: digger
+  visiblename: digger
+  version: "20020314"
+  origversion: 20020314-6
+  status: outdated
+  summary: the digger game, cloned and remastered with additional features
+  maintainers:
+    - chris_l@aur
+  licenses:
+    - GPL
+- repo: vaur
+  srcname: digger-git
+  binname: digger-git
+  visiblename: digger-git
+  version: r644.17a032d
+  origversion: r644.17a032d-1
+  status: rolling
+  summary: Classic 1983 arcade mining game, remastered fork with SDL2 and SIP network play (git)
+  maintainers:
+    - directrix1@aur
+  licenses:
+    - beerware
+    - BSD-2-Clause
+    - GPL-2.0-only
