@@ -7,7 +7,7 @@ about:
   latestVersion: "backend-ee/v0.1.7.37"
   latestRelease: "backend-ee/v0.1.7.37"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T06:38:31Z
+  collectedAt: 2027-01-02T05:57:01Z
 timeline:
   created: 2023-02-24
   lastCommit: 2026-12-10
@@ -17,10 +17,10 @@ timeline:
 popularity:
   star: 5130
   watcher: 17
-  fork: 616
+  fork: 617
   release: 453
   contributor: 84
-  pullRequest: 2104
+  pullRequest: 2105
   issue: 659
 language:
   Go: 2842128
@@ -36,31 +36,31 @@ language:
 totalBytes: 3773222
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 7
     mergedPR: 1
-    openPR: 3
+    openPR: 4
     closedIssue: 0
     openIssue: 5
     commit: 6
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 7
     mergedPR: 3
     openPR: 10
     closedIssue: 1
-    openIssue: 9
+    openIssue: 7
     commit: 7
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 10
     mergedPR: 11
-    openPR: 17
+    openPR: 18
     closedIssue: 1
-    openIssue: 18
+    openIssue: 17
     commit: 11
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 16
     mergedPR: 17
     openPR: 34
@@ -68,21 +68,21 @@ recent:
     openIssue: 33
     commit: 18
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 53
-    mergedPR: 70
+    mergedPR: 68
     openPR: 66
     closedIssue: 13
     openIssue: 57
     commit: 67
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 100
     mergedPR: 499
     openPR: 85
     closedIssue: 43
     openIssue: 163
-    commit: 637
+    commit: 636
 total:
   release: 453
   mergedPR: 1741
@@ -92,7 +92,7 @@ total:
   commit: 2973
 ---
 path: /home/runner/.x-repo/github.com/diggerhq/digger
-collectedAt: 2027-01-01T06:38:40Z
+collectedAt: 2027-01-02T05:57:10Z
 loc:
   Go:
     code: 68340
